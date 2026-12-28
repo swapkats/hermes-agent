@@ -13633,8 +13633,6 @@ def main(
         raise KeyboardInterrupt()
     try:
         import signal as _signal
-import utils.transport
-import utils.session
         _signal.signal(_signal.SIGTERM, _signal_handler_q)
         if hasattr(_signal, "SIGHUP"):
             _signal.signal(_signal.SIGHUP, _signal_handler_q)
